@@ -86,3 +86,9 @@
 .studio-image,.studio-core-preview{transform:none!important;filter:none!important}
 .photo,.material-photo,.preview-stage,.material-carousel,.bitmap-preview{background:#e7eaf0!important}
 .photo>.studio-image,.preview-stage .studio-image,.preview-image-open .studio-image,#modal .studio-image{object-fit:cover}
+/* Finish card = Figma 428:4016: card 248 wide, padding 8/8/16 once (on .card-select), image 232x155, selected has 2px inside border */
+@media(min-width:761px){
+.gallery .card{padding:0!important;box-sizing:border-box;border:0;outline:0!important}
+.gallery .card.selected{border:2px solid #42566b;outline:0!important;box-shadow:none}
+.gallery .card .photo{aspect-ratio:auto!important;height:155px!important;width:100%!important}
+}
