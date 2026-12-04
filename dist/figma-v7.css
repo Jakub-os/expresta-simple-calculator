@@ -82,3 +82,7 @@
 /* Large previews: image shown as-is, no extra tilt/shadow */
 .preview-stage .studio-image,.preview-image-open .studio-image,#modal .studio-image{transform:none!important;filter:none!important}
 .preview-stage{background:transparent!important}
+/* Studio images are straight and carry their own background and shadow: never rotate or filter them */
+.studio-image,.studio-core-preview{transform:none!important;filter:none!important}
+.photo,.material-photo,.preview-stage,.material-carousel,.bitmap-preview{background:#e7eaf0!important}
+.photo>.studio-image,.preview-stage .studio-image,.preview-image-open .studio-image,#modal .studio-image{object-fit:cover}
