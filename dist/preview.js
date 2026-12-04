@@ -28,7 +28,7 @@ function studioImage(s,side='front',uid='preview',thumbnail=false){
  const thumb=thumbnail&&side==='front'&&!s.round;
  const imageKey=thumb?`${key}-thumb`:key;
  // Large square-front views use the exact PNG bytes from Figma.
- const src=`assets/studio/finish-${imageKey}.webp?v=2`;
+ const src=!thumbnail&&original?`assets/studio/originals/${studioOriginals[s.preset]}`:`assets/studio/finish-${imageKey}.webp`;
  const foil=s.foil!=='none'&&(s.side==='both'||s.side===side)&&s.preset===6;
  const alt=`STUDIO — ${presets[s.preset][0]}, ${side==='front'?'predná':'zadná'} strana, ${s.round?'zaoblené':'rovné'} rohy${foil?', '+(s.foil==='gold'?'zlatá':'strieborná')+' fólia':''}${blank?', bez potlače':''}`;
  return `<img class="studio-image" src="${src}" width="${thumb?768:1536}" height="${thumb?512:1024}" alt="${esc(alt)}" loading="${thumbnail?'lazy':'eager'}" decoding="async">`;
