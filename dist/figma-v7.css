@@ -25,7 +25,7 @@
 .v7-pill .v7-chevron{transition:transform .15s}
 .v7-pill[aria-expanded="true"] .v7-chevron{transform:rotate(180deg)}
 
-.speeds .v7-relax-chart{display:flex;flex-direction:column;gap:10px;padding:12px 14px;border-radius:6px;background:#eef2f8;color:var(--ink,#42566b);font-size:14px;line-height:1.4;cursor:default}
+.speeds .v7-relax-chart{display:flex;flex-direction:column;gap:10px;padding:4px;border-radius:6px;background:transparent;color:var(--ink,#42566b);font-size:14px;line-height:1.4;cursor:default}
 .speeds .v7-relax-chart .v7-relax-title{margin:0;font-size:14px;font-weight:400;line-height:normal;color:var(--ink,#42566b);text-align:right}
 .speeds .v7-relax-bar{display:flex;height:18px;border-radius:9px;overflow:hidden}
 .v7-relax-bar .early,.v7-relax-legend .early{background:#d6e0ed}
