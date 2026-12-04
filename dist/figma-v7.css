@@ -92,3 +92,4 @@
 .gallery .card.selected{border:2px solid #42566b;outline:0!important;box-shadow:none}
 .gallery .card .photo{aspect-ratio:auto!important;height:155px!important;width:100%!important}
 }
+.speeds .v7-speed .v7-speed-select:hover,.speeds .v7-speed .v7-speed-select:active{background:none;background-color:transparent}
